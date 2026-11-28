@@ -1,4 +1,5 @@
 import Hero from "@/components/Hero";
+import OptimizerLabPreview from "@/components/optimizer-lab/OptimizerLabPreview";
 import ExploreWorld from "@/components/ExploreWorld";
 import About from "@/components/About";
 import Engineer from "@/components/Engineer";
@@ -10,19 +11,13 @@ export default function Home() {
   return (
     <main>
       <Hero />
-
+      <OptimizerLabPreview />
       <ExploreWorld />
-
       <About />
-
       <Engineer />
-
       <Dancer />
-
-      <Artist/>
-
+      <Artist />
       <Creator />
-
     </main>
   );
 }
