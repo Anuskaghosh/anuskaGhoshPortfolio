@@ -8,7 +8,7 @@ const worlds = [
     subtitle: "Data · ML · AI",
     description:
       "Exploring data, machine learning and intelligent systems.",
-    image: "/images/engineer.jpg",
+    image: "/images/engineer/anuskaengineer.png",
     href: "#engineer",
   },
   {
@@ -16,7 +16,7 @@ const worlds = [
     subtitle: "Bharatanatyam",
     description:
       "A journey through rhythm, expression and classical dance.",
-    image: "/images/dancer.jpg",
+    image: "/images/dance/anuskaBharatnatyam.png",
     href: "#dancer",
   },
   {
@@ -24,7 +24,7 @@ const worlds = [
     subtitle: "Art · Sketches · Creativity",
     description:
       "Creating through colours, lines and imagination.",
-    image: "/images/artist.jpg",
+    image: "/images/art/art-card.jpg",
     href: "#artist",
   },
   {
@@ -32,7 +32,7 @@ const worlds = [
     subtitle: "Vlogs · Beauty · Lifestyle",
     description:
       "Sharing stories, beauty, experiences and everyday creativity.",
-    image: "/images/creator.jpg",
+    image: "/images/creator/creator-card.jpg",
     href: "#creator",
   },
 ];
@@ -65,9 +65,9 @@ export default function ExploreWorld() {
             transition={{ duration: 0.8 }}
             className="font-serif text-5xl leading-tight md:text-7xl"
           >
-            Her world,
+            My world,
             <br />
-            <span className="text-white/40">her many sides.</span>
+            <span className="text-white/40">my many sides.</span>
           </motion.h2>
 
           <motion.p
@@ -78,7 +78,7 @@ export default function ExploreWorld() {
             className="mt-6 max-w-lg text-base leading-relaxed text-white/50"
           >
             There is more than one way to create, explore and express.
-            Choose a side of Anuska's world to discover.
+            Choose a side of my world to discover.
           </motion.p>
 
         </div>

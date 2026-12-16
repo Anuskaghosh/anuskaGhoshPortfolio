@@ -190,8 +190,8 @@ export default function Artist() {
           >
             Before pixels, models and code, there were
             lines, colours and imagination. Visual art
-            gives Anuska another language through which
-            she can observe and create.
+            gives me another language through which
+            I can observe and create.
           </motion.p>
         </div>
 
@@ -292,8 +292,8 @@ export default function Artist() {
 
             <p className="mt-10 max-w-2xl text-[15px] leading-8 text-black/55">
               Through painting, sketching and visual
-              experimentation, Anuska explores a more
-              intuitive side of her creativity — one that
+              experimentation, I explore a more
+              intuitive side of my creativity — one that
               exists outside the structure of technology.
             </p>
           </motion.div>
